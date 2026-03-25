@@ -68,3 +68,64 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+# MERN Multi-User Task Manager
+
+## Features
+
+* JWT Authentication
+* Secure Password Hashing (bcrypt)
+* Multi-user system (data isolation)
+* CRUD operations on tasks
+* Protected routes
+
+## Tech Stack
+
+* MongoDB
+* Express.js
+* React.js
+* Node.js
+
+## Setup Instructions
+
+### Backend
+
+```bash
+cd backend
+npm install
+```
+
+Create `.env` file:
+
+```
+MONGO_URI=your_mongodb_uri
+JWT_SECRET=your_secret
+```
+
+Run:
+
+```bash
+npm start
+```
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
+
+## API Endpoints
+
+* POST /api/auth/register
+* POST /api/auth/login
+* GET /api/tasks
+* POST /api/tasks
+* PUT /api/tasks/:id
+* DELETE /api/tasks/:id
+
+## Author
+
+Vedant Shukla
+
